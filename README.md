@@ -117,3 +117,15 @@ Portfólio das atividades ACP realizadas pela Etec Fernando Prestes em colabora�
 **Palestra:** Inteligência Artificial na Prática: Aplicações no Mercado<br>
 **Data:** 16 de Setembro de 2025  
 ---
+
+## 2026
+
+**Palestrante:** Tamires Martins e Matheus Jorge da Silva<br>
+**Palestra:** Analista de Suporte na Prática: Como é trabalhar como analista de suporte<br>
+**Data:** 10 de Junho de 2026  
+---
+
+**Palestrante:** Representantes da Itix<br>
+**Palestra:** Melhorias para o Linkedin e Github<br>
+**Data:** 10 de Agosto de 2026  
+---
