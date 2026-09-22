@@ -120,6 +120,11 @@ Portfólio das atividades ACP realizadas pela Etec Fernando Prestes em colabora�
 
 ## 2026
 
+**Curso:** Criatividade e Inovação<br>
+**Oferecido por:** Fundação Iochpe<br>
+**Data:** 2 de junho de 2026  
+---
+
 **Palestrante:** Tamires Martins e Matheus Jorge da Silva (Itix)<br>
 **Palestra:** Analista de Suporte na Prática: Como é trabalhar como analista de suporte<br>
 **Data:** 10 de Junho de 2026  
