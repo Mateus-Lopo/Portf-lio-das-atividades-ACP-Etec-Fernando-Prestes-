@@ -134,3 +134,8 @@ Portfólio das atividades ACP realizadas pela Etec Fernando Prestes em colabora�
 **Palestra:** Melhorias para o Linkedin e Github<br>
 **Data:** 10 de Agosto de 2026  
 ---
+
+**Curso:** Fundamentos de cibersegurança<br>
+**Oferecido por:** IBM SkillsBuild<br>
+**Data:** 07 de Outubro de 2026  
+---
